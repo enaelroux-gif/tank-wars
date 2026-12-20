@@ -1,0 +1,6 @@
+{
+  "name": "Bastion des Deux Tours",
+  "description": "Jeu de chars 3D en équipe : protégez les deux avant-postes fortifiés avec votre escadron de tanks avant que les ennemis n'assiègent le château.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
